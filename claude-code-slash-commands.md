@@ -216,7 +216,7 @@ For example:
 ```markdown  theme={null}
 ---
 allowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)
-argument-hint: [message]
+argument-hint: "[message]"
 description: Create a git commit
 model: claude-3-5-haiku-20241022
 ---
@@ -228,7 +228,7 @@ Example using positional arguments:
 
 ```markdown  theme={null}
 ---
-argument-hint: [pr-number] [priority] [assignee]
+argument-hint: "[pr-number] [priority] [assignee]"
 description: Review pull request
 ---
 

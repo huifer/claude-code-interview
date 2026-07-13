@@ -1,6 +1,6 @@
 ---
 description: 初始化系统配置，引导用户完成初始设置。配置个人信息、目标职位、薪资期望，并创建基础数据文件。
-argument-hint: [no arguments]
+argument-hint: "[no arguments]"
 allowed-tools: Read, Write, Edit
 ---
 

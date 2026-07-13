@@ -1,6 +1,6 @@
 ---
 description: 生成可视化分析仪表板，展示求职进度、面试表现、技能差距等。支持多种输出格式。
-argument-hint: [output-format] [time-range]
+argument-hint: "[output-format] [time-range]"
 allowed-tools: Read, Write, Glob, Grep
 ---
 

@@ -1,6 +1,6 @@
 ---
 description: 基于面试反馈和自我分析，生成详细的弱点改进计划。提供学习资源、练习建议、时间规划。
-argument-hint: [interview-id] [focus-area]
+argument-hint: "[interview-id] [focus-area]"
 allowed-tools: Read, Write
 ---
 

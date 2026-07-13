@@ -1,6 +1,6 @@
 ---
 description: 同步面试安排到日历。支持iCal导出、Google Calendar导入、提醒设置。
-argument-hint: [action] [calendar-type]
+argument-hint: "[action] [calendar-type]"
 allowed-tools: Read, Write, Glob
 ---
 

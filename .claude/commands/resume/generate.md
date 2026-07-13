@@ -1,6 +1,6 @@
 ---
 description: 根据JSON简历生成格式化的Markdown文档
-argument-hint: [variant-name]
+argument-hint: "[variant-name]"
 allowed-tools: Read, Write, Edit
 ---
 

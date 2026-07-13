@@ -1,6 +1,6 @@
 ---
 description: 分析市场趋势、技能需求、薪资水平等市场情报。提供竞争定位和技能投资建议。
-argument-hint: [analysis-type] [location]
+argument-hint: "[analysis-type] [location]"
 allowed-tools: Read, Write, Glob, Grep
 ---
 
